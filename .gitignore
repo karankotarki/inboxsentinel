@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+sandbox/
+models/*.joblib
+data/emails.csv
