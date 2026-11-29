@@ -1,0 +1,223 @@
+{
+  "n_samples": 1200,
+  "n_train": 960,
+  "n_test": 240,
+  "intent": {
+    "cv_f1_macro_mean": 1.0,
+    "cv_f1_macro_std": 0.0,
+    "test_f1_macro": 1.0,
+    "labels": [
+      "meeting_request",
+      "bill_renewal",
+      "newsletter",
+      "question",
+      "personal",
+      "phishing_spam"
+    ],
+    "confusion_matrix": [
+      [
+        40,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        40,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        40,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        40,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        40,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        40
+      ]
+    ],
+    "report": {
+      "meeting_request": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 40.0
+      },
+      "bill_renewal": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 40.0
+      },
+      "newsletter": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 40.0
+      },
+      "question": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 40.0
+      },
+      "personal": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 40.0
+      },
+      "phishing_spam": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 40.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 240.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 240.0
+      }
+    }
+  },
+  "threat": {
+    "cv_f1_mean": 0.9982300884955752,
+    "cv_f1_std": 0.003539823008849563,
+    "test_f1": 1.0,
+    "test_roc_auc": 1.0,
+    "confusion_matrix": [
+      [
+        168,
+        0
+      ],
+      [
+        0,
+        72
+      ]
+    ]
+  },
+  "comparison": [
+    {
+      "model": "Multinomial Naive Bayes",
+      "cv_f1_macro": 1.0,
+      "handwritten_f1_macro": 0.9442501942501943
+    },
+    {
+      "model": "Linear SVM",
+      "cv_f1_macro": 1.0,
+      "handwritten_f1_macro": 0.9737373737373737
+    },
+    {
+      "model": "Logistic Regression (chosen)",
+      "cv_f1_macro": 1.0,
+      "handwritten_f1_macro": 0.9488636363636364
+    }
+  ],
+  "handwritten_eval": {
+    "n": 36,
+    "intent_f1_macro": 0.9488636363636364,
+    "intent_accuracy": 0.9444444444444444,
+    "intent_confusion_matrix": [
+      [
+        7,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ]
+    ],
+    "threat_ml_only_f1": 0.9473684210526315,
+    "threat_ml_plus_rules_f1": 0.9473684210526315,
+    "threat_ml_plus_rules_recall": 0.9,
+    "threat_false_positives": 0,
+    "misclassified": [
+      {
+        "subject": "College bulletin",
+        "true": "newsletter",
+        "pred": "meeting_request"
+      },
+      {
+        "subject": "Install help",
+        "true": "question",
+        "pred": "meeting_request"
+      }
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+From: billing@fastnet.example
+Subject: Your broadband bill is ready
+Your broadband bill of Rs 799 is due on Friday. Pay before the due date to avoid late fees.
